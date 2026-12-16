@@ -1,35 +1,35 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-16T02:44:52.767809+00:00",
+  "updatedAt": "2026-12-16T17:44:24.388004+00:00",
   "source": "Yahoo Finance",
   "prices": {
     "OZATD": {
-      "price": 94.8,
-      "previousClose": 100.9,
-      "changePct": -6.0456,
+      "price": 88.75,
+      "previousClose": 94.8,
+      "changePct": -6.3819,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:59+00:00"
+      "marketTime": "2026-12-16T15:09:47+00:00"
     },
     "DSTKF": {
-      "price": 139.6,
-      "previousClose": 134.8,
-      "changePct": 3.5608,
+      "price": 137.7,
+      "previousClose": 139.6,
+      "changePct": -1.361,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:54+00:00"
+      "marketTime": "2026-12-16T15:09:46+00:00"
     },
     "TEHOL": {
-      "price": 2.58,
-      "previousClose": 2.35,
-      "changePct": 9.7872,
+      "price": 2.65,
+      "previousClose": 2.58,
+      "changePct": 2.7132,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:46+00:00"
+      "marketTime": "2026-12-16T15:09:08+00:00"
     },
     "PEKGY": {
-      "price": 1.03,
-      "previousClose": 0.94,
-      "changePct": 9.5745,
+      "price": 0.93,
+      "previousClose": 1.03,
+      "changePct": -9.7087,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:59+00:00"
+      "marketTime": "2026-12-16T15:09:48+00:00"
     },
     "TRHOL": {
       "price": 65.65,
@@ -46,74 +46,74 @@
       "marketTime": "2026-10-27T15:05:12+00:00"
     },
     "SELEC": {
-      "price": 96.55,
-      "previousClose": 101.6,
-      "changePct": -4.9705,
+      "price": 91.6,
+      "previousClose": 96.55,
+      "changePct": -5.1269,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:08:06+00:00"
+      "marketTime": "2026-12-16T15:09:34+00:00"
     },
     "ANELE": {
-      "price": 15.29,
-      "previousClose": 15.3,
-      "changePct": -0.0654,
+      "price": 13.86,
+      "previousClose": 15.29,
+      "changePct": -9.3525,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:08:29+00:00"
+      "marketTime": "2026-12-16T15:09:10+00:00"
     },
     "BIGEN": {
-      "price": 29.6,
-      "previousClose": 26.92,
-      "changePct": 9.9554,
+      "price": 32.56,
+      "previousClose": 29.6,
+      "changePct": 10.0,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:05:07+00:00"
+      "marketTime": "2026-12-16T15:08:59+00:00"
     },
     "ALKLC": {
-      "price": 27.22,
-      "previousClose": 29.7,
-      "changePct": -8.3502,
+      "price": 26.16,
+      "previousClose": 27.22,
+      "changePct": -3.8942,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:08:01+00:00"
+      "marketTime": "2026-12-16T15:08:02+00:00"
     },
     "SVGYO": {
-      "price": 2.8,
-      "previousClose": 2.86,
-      "changePct": -2.0979,
+      "price": 2.7,
+      "previousClose": 2.8,
+      "changePct": -3.5714,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:08:56+00:00"
+      "marketTime": "2026-12-16T15:09:59+00:00"
     },
     "EUPWR": {
-      "price": 29.76,
-      "previousClose": 30.28,
-      "changePct": -1.7173,
+      "price": 28.76,
+      "previousClose": 29.76,
+      "changePct": -3.3602,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:07+00:00"
+      "marketTime": "2026-12-16T15:09:45+00:00"
     },
     "TMPOL": {
-      "price": 68.15,
-      "previousClose": 74.15,
-      "changePct": -8.0917,
+      "price": 65.65,
+      "previousClose": 68.15,
+      "changePct": -3.6684,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:15+00:00"
+      "marketTime": "2026-12-16T15:05:28+00:00"
     },
     "YKBNK": {
-      "price": 30.82,
-      "previousClose": 31.22,
-      "changePct": -1.2812,
+      "price": 30.6,
+      "previousClose": 30.82,
+      "changePct": -0.7138,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:44+00:00"
+      "marketTime": "2026-12-16T15:09:51+00:00"
     },
     "ISVEA": {
-      "price": 19.1,
-      "previousClose": 20.46,
-      "changePct": -6.6471,
+      "price": 18.9,
+      "previousClose": 19.1,
+      "changePct": -1.0471,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:50+00:00"
+      "marketTime": "2026-12-16T15:09:29+00:00"
     },
     "KARCL": {
-      "price": 40.12,
-      "previousClose": 42.7,
-      "changePct": -6.0422,
+      "price": 38.04,
+      "previousClose": 40.12,
+      "changePct": -5.1844,
       "currency": "TRY",
-      "marketTime": "2026-12-15T15:09:23+00:00"
+      "marketTime": "2026-12-16T15:08:13+00:00"
     }
   },
   "errors": {}

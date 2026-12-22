@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-22T14:45:09.731473+00:00",
+  "updatedAt": "2026-12-22T20:34:56.001262+00:00",
   "source": "Yahoo Finance",
   "prices": {
     "OZATD": {
@@ -8,28 +8,28 @@
       "previousClose": 103.5,
       "changePct": -10.0,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:49+00:00"
+      "marketTime": "2026-12-22T15:08:02+00:00"
     },
     "DSTKF": {
       "price": 106.2,
       "previousClose": 118.0,
       "changePct": -10.0,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:02+00:00"
+      "marketTime": "2026-12-22T15:09:36+00:00"
     },
     "TEHOL": {
-      "price": 2.1,
+      "price": 2.07,
       "previousClose": 2.3,
-      "changePct": -8.6957,
+      "changePct": -10.0,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:00+00:00"
+      "marketTime": "2026-12-22T15:09:48+00:00"
     },
     "PEKGY": {
-      "price": 0.76,
+      "price": 0.74,
       "previousClose": 0.82,
-      "changePct": -7.3171,
+      "changePct": -9.7561,
       "currency": "TRY",
-      "marketTime": "2026-12-22T10:55:07+00:00"
+      "marketTime": "2026-12-22T15:09:59+00:00"
     },
     "TRHOL": {
       "price": 65.65,
@@ -46,74 +46,74 @@
       "marketTime": "2026-10-27T15:05:12+00:00"
     },
     "SELEC": {
-      "price": 111.4,
+      "price": 110.5,
       "previousClose": 116.7,
-      "changePct": -4.5416,
+      "changePct": -5.3128,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:01+00:00"
+      "marketTime": "2026-12-22T15:09:14+00:00"
     },
     "ANELE": {
-      "price": 12.05,
+      "price": 11.95,
       "previousClose": 12.36,
-      "changePct": -2.5081,
+      "changePct": -3.3172,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:25+00:00"
+      "marketTime": "2026-12-22T15:08:15+00:00"
     },
     "BIGEN": {
-      "price": 31.16,
+      "price": 29.56,
       "previousClose": 31.3,
-      "changePct": -0.4473,
+      "changePct": -5.5591,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:31+00:00"
+      "marketTime": "2026-12-22T15:09:33+00:00"
     },
     "ALKLC": {
-      "price": 25.02,
+      "price": 24.98,
       "previousClose": 27.48,
-      "changePct": -8.952,
+      "changePct": -9.0975,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:49+00:00"
+      "marketTime": "2026-12-22T15:05:09+00:00"
     },
     "SVGYO": {
-      "price": 2.39,
+      "price": 2.38,
       "previousClose": 2.64,
-      "changePct": -9.4697,
+      "changePct": -9.8485,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:56+00:00"
+      "marketTime": "2026-12-22T15:09:15+00:00"
     },
     "EUPWR": {
-      "price": 28.32,
+      "price": 28.22,
       "previousClose": 29.82,
-      "changePct": -5.0302,
+      "changePct": -5.3655,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:29:59+00:00"
+      "marketTime": "2026-12-22T15:09:58+00:00"
     },
     "TMPOL": {
-      "price": 57.75,
+      "price": 59.0,
       "previousClose": 62.55,
-      "changePct": -7.6739,
+      "changePct": -5.6755,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:01+00:00"
+      "marketTime": "2026-12-22T15:09:51+00:00"
     },
     "YKBNK": {
-      "price": 31.48,
+      "price": 31.42,
       "previousClose": 31.6,
-      "changePct": -0.3797,
+      "changePct": -0.5696,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:07+00:00"
+      "marketTime": "2026-12-22T15:09:56+00:00"
     },
     "ISVEA": {
-      "price": 17.0,
+      "price": 16.85,
       "previousClose": 18.63,
-      "changePct": -8.7493,
+      "changePct": -9.5545,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:06+00:00"
+      "marketTime": "2026-12-22T15:08:02+00:00"
     },
     "KARCL": {
-      "price": 34.48,
+      "price": 34.16,
       "previousClose": 37.94,
-      "changePct": -9.1197,
+      "changePct": -9.9631,
       "currency": "TRY",
-      "marketTime": "2026-12-22T14:30:07+00:00"
+      "marketTime": "2026-12-22T15:08:02+00:00"
     }
   },
   "errors": {}

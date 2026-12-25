@@ -1,35 +1,35 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-25T14:28:26.705638+00:00",
+  "updatedAt": "2026-12-25T20:01:20.326026+00:00",
   "source": "Yahoo Finance",
   "prices": {
     "OZATD": {
-      "price": 87.85,
+      "price": 86.35,
       "previousClose": 91.6,
-      "changePct": -4.0939,
+      "changePct": -5.7314,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:15+00:00"
+      "marketTime": "2026-12-25T15:08:36+00:00"
     },
     "DSTKF": {
-      "price": 99.05,
+      "price": 97.75,
       "previousClose": 101.0,
-      "changePct": -1.9307,
+      "changePct": -3.2178,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:11:50+00:00"
+      "marketTime": "2026-12-25T15:09:45+00:00"
     },
     "TEHOL": {
-      "price": 2.01,
+      "price": 1.96,
       "previousClose": 2.12,
-      "changePct": -5.1887,
+      "changePct": -7.5472,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:09+00:00"
+      "marketTime": "2026-12-25T15:08:17+00:00"
     },
     "PEKGY": {
-      "price": 0.73,
+      "price": 0.79,
       "previousClose": 0.75,
-      "changePct": -2.6667,
+      "changePct": 5.3333,
       "currency": "TRY",
-      "marketTime": "2026-12-25T10:55:12+00:00"
+      "marketTime": "2026-12-25T15:09:55+00:00"
     },
     "TRHOL": {
       "price": 65.65,
@@ -46,74 +46,74 @@
       "marketTime": "2026-10-27T15:05:12+00:00"
     },
     "SELEC": {
-      "price": 123.5,
+      "price": 125.0,
       "previousClose": 114.4,
-      "changePct": 7.9545,
+      "changePct": 9.2657,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:12:48+00:00"
+      "marketTime": "2026-12-25T15:09:05+00:00"
     },
     "ANELE": {
-      "price": 10.7,
+      "price": 10.74,
       "previousClose": 11.37,
-      "changePct": -5.8927,
+      "changePct": -5.5409,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:21+00:00"
+      "marketTime": "2026-12-25T15:09:20+00:00"
     },
     "BIGEN": {
-      "price": 27.2,
+      "price": 26.54,
       "previousClose": 28.78,
-      "changePct": -5.4899,
+      "changePct": -7.7832,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:17+00:00"
+      "marketTime": "2026-12-25T15:09:29+00:00"
     },
     "ALKLC": {
-      "price": 25.12,
+      "price": 25.58,
       "previousClose": 24.56,
-      "changePct": 2.2801,
+      "changePct": 4.1531,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:08+00:00"
+      "marketTime": "2026-12-25T15:08:01+00:00"
     },
     "SVGYO": {
-      "price": 2.52,
+      "price": 2.51,
       "previousClose": 2.7,
-      "changePct": -6.6667,
+      "changePct": -7.037,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:12:42+00:00"
+      "marketTime": "2026-12-25T15:08:51+00:00"
     },
     "EUPWR": {
-      "price": 26.62,
+      "price": 26.68,
       "previousClose": 26.54,
-      "changePct": 0.3014,
+      "changePct": 0.5275,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:22+00:00"
+      "marketTime": "2026-12-25T15:09:56+00:00"
     },
     "TMPOL": {
-      "price": 56.35,
+      "price": 57.35,
       "previousClose": 58.9,
-      "changePct": -4.3294,
+      "changePct": -2.6316,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:12:53+00:00"
+      "marketTime": "2026-12-25T15:08:02+00:00"
     },
     "YKBNK": {
       "price": 33.0,
       "previousClose": 32.86,
       "changePct": 0.426,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:23+00:00"
+      "marketTime": "2026-12-25T15:09:58+00:00"
     },
     "ISVEA": {
-      "price": 16.77,
+      "price": 16.61,
       "previousClose": 17.71,
-      "changePct": -5.3077,
+      "changePct": -6.2112,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:20+00:00"
+      "marketTime": "2026-12-25T15:09:07+00:00"
     },
     "KARCL": {
-      "price": 34.84,
+      "price": 35.1,
       "previousClose": 36.0,
-      "changePct": -3.2222,
+      "changePct": -2.5,
       "currency": "TRY",
-      "marketTime": "2026-12-25T14:13:21+00:00"
+      "marketTime": "2026-12-25T15:08:45+00:00"
     }
   },
   "errors": {}

@@ -1,35 +1,35 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-30T14:50:33.754243+00:00",
+  "updatedAt": "2026-12-30T20:59:58.722262+00:00",
   "source": "Yahoo Finance",
   "prices": {
     "OZATD": {
-      "price": 93.2,
+      "price": 92.4,
       "previousClose": 91.0,
-      "changePct": 2.4176,
+      "changePct": 1.5385,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:19+00:00"
+      "marketTime": "2026-12-30T15:08:02+00:00"
     },
     "DSTKF": {
-      "price": 104.4,
+      "price": 106.5,
       "previousClose": 100.0,
-      "changePct": 4.4,
+      "changePct": 6.5,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:02+00:00"
+      "marketTime": "2026-12-30T15:09:43+00:00"
     },
     "TEHOL": {
-      "price": 2.15,
+      "price": 2.13,
       "previousClose": 2.03,
-      "changePct": 5.9113,
+      "changePct": 4.9261,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:20+00:00"
+      "marketTime": "2026-12-30T15:09:16+00:00"
     },
     "PEKGY": {
       "price": 0.83,
       "previousClose": 0.76,
       "changePct": 9.2105,
       "currency": "TRY",
-      "marketTime": "2026-12-30T10:55:26+00:00"
+      "marketTime": "2026-12-30T15:09:43+00:00"
     },
     "TRHOL": {
       "price": 65.65,
@@ -46,74 +46,74 @@
       "marketTime": "2026-10-27T15:05:12+00:00"
     },
     "SELEC": {
-      "price": 118.7,
+      "price": 119.3,
       "previousClose": 111.6,
-      "changePct": 6.362,
+      "changePct": 6.8996,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:25+00:00"
+      "marketTime": "2026-12-30T15:08:59+00:00"
     },
     "ANELE": {
-      "price": 11.12,
+      "price": 11.23,
       "previousClose": 10.8,
-      "changePct": 2.963,
+      "changePct": 3.9815,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:02+00:00"
+      "marketTime": "2026-12-30T15:09:06+00:00"
     },
     "BIGEN": {
-      "price": 26.0,
+      "price": 27.06,
       "previousClose": 26.28,
-      "changePct": -1.0654,
+      "changePct": 2.968,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:25+00:00"
+      "marketTime": "2026-12-30T15:09:50+00:00"
     },
     "ALKLC": {
-      "price": 25.5,
+      "price": 25.32,
       "previousClose": 24.92,
-      "changePct": 2.3274,
+      "changePct": 1.6051,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:23+00:00"
+      "marketTime": "2026-12-30T15:09:58+00:00"
     },
     "SVGYO": {
-      "price": 2.62,
+      "price": 2.61,
       "previousClose": 2.54,
-      "changePct": 3.1496,
+      "changePct": 2.7559,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:34:42+00:00"
+      "marketTime": "2026-12-30T15:08:01+00:00"
     },
     "EUPWR": {
-      "price": 29.68,
+      "price": 29.5,
       "previousClose": 28.34,
-      "changePct": 4.7283,
+      "changePct": 4.0932,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:28+00:00"
+      "marketTime": "2026-12-30T15:09:40+00:00"
     },
     "TMPOL": {
-      "price": 61.0,
+      "price": 60.7,
       "previousClose": 57.35,
-      "changePct": 6.3644,
+      "changePct": 5.8413,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:33:53+00:00"
+      "marketTime": "2026-12-30T15:08:01+00:00"
     },
     "YKBNK": {
-      "price": 34.4,
+      "price": 34.56,
       "previousClose": 34.32,
-      "changePct": 0.2331,
+      "changePct": 0.6993,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:17+00:00"
+      "marketTime": "2026-12-30T15:09:58+00:00"
     },
     "ISVEA": {
       "price": 17.38,
       "previousClose": 15.8,
       "changePct": 10.0,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:33:09+00:00"
+      "marketTime": "2026-12-30T15:05:28+00:00"
     },
     "KARCL": {
-      "price": 37.58,
+      "price": 37.62,
       "previousClose": 35.44,
-      "changePct": 6.0384,
+      "changePct": 6.1512,
       "currency": "TRY",
-      "marketTime": "2026-12-30T14:35:11+00:00"
+      "marketTime": "2026-12-30T15:09:49+00:00"
     }
   },
   "errors": {}
